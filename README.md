@@ -1,16 +1,37 @@
-## Hi there 👋
+# 👋 Hi, I'm Rachel Mareraki
 
-<!--
-**muddyducky/muddyducky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Full Stack Developer in training based in Christchurch, NZ. Currently studying at Mission Ready HQ and building modern web applications using:
 
-Here are some ideas to get you started:
+**Tech Stack:**  
+JavaScript | React | Node.js | Express | MongoDB | MySQL | CSS | HTML | ES6 Modules  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Cloud & Tools:**  
+Azure | Google Cloud | Docker | Gemini AI  
+
+**Learning:**  
+Python | Next.js | TypeScript
+
+---
+
+## 🚀 Projects I'm Proud Of
+
+- **Auction CLI Tool** – Full CRUD CLI app with MongoDB and dynamic command rendering  
+- **Z Station App 2** – Interactive map-based station finder built with MERN  
+
+
+---
+
+## 🌱 What I'm Working On
+
+- Expanding into Python, Next.js, and TypeScript  
+- Building scalable, cloud-integrated apps  
+- Refining my documentation and commit workflows
+
+---
+
+## 📫 Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/rachel-mareraki-72978098/)
+- Email: Rachelm@missionreadyhq.com
+
+
